@@ -1,0 +1,303 @@
+{
+  "atualizado_em": "2026-12-28T21:55:41Z",
+  "total_incendios": 10,
+  "total_outras_relevantes": 4,
+  "incendios": [
+    {
+      "id": "20261828964",
+      "data": "28-12-2026",
+      "hora": "21:45",
+      "distrito": "Bragança",
+      "concelho": "Macedo De Cavaleiros",
+      "freguesia": "Carrapatas",
+      "localidade": "Carrapatas  ---",
+      "natureza": "Habitacional",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.515113,
+      "longitude": -7.005906,
+      "meios": {
+        "operacionais": 4,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828934",
+      "data": "28-12-2026",
+      "hora": "21:36",
+      "distrito": "Coimbra",
+      "concelho": "Coimbra",
+      "freguesia": "Eiras E São Paulo De Frades",
+      "localidade": "Eiras Ingote",
+      "natureza": "Queima",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 40.248789,
+      "longitude": -8.423418,
+      "meios": {
+        "operacionais": 8,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828893",
+      "data": "28-12-2026",
+      "hora": "21:16",
+      "distrito": "Setúbal",
+      "concelho": "Barreiro",
+      "freguesia": "Palhais E Coina",
+      "localidade": "Coina En 10-3",
+      "natureza": "Habitacional",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 38.595522,
+      "longitude": -9.043332,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828869",
+      "data": "28-12-2026",
+      "hora": "21:18",
+      "distrito": "Santarém",
+      "concelho": "Rio Maior",
+      "freguesia": "Rio Maior",
+      "localidade": "Anteporta  ---",
+      "natureza": "Indústria, Oficina e Armazém",
+      "estado": "Em Resolução",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 39.293153,
+      "longitude": -8.917427,
+      "meios": {
+        "operacionais": 8,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828848",
+      "data": "28-12-2026",
+      "hora": "21:07",
+      "distrito": "Braga",
+      "concelho": "Guimarães",
+      "freguesia": "Costa",
+      "localidade": "---  Rua Lugarinho 242",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.437172,
+      "longitude": -8.274082,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828798",
+      "data": "28-12-2026",
+      "hora": "20:54",
+      "distrito": "Porto",
+      "concelho": "Porto",
+      "freguesia": "Lordelo Do Ouro E Massarelos",
+      "localidade": "União Das Freguesias De Lordelo Do Ouro E Massarelos Rua Júlio Lourenço Pinto 127, 4150-004 Porto, Portugal",
+      "natureza": "Detritos não confinados",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.1533,
+      "longitude": -8.646647,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828764",
+      "data": "28-12-2026",
+      "hora": "20:44",
+      "distrito": "Coimbra",
+      "concelho": "Figueira Da Foz",
+      "freguesia": "São Julião Da Figueira Da Foz",
+      "localidade": "Figueira Da Foz Rua Afonso De Albuquerque",
+      "natureza": "Edifícios degradados ou devolutos",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 40.150493,
+      "longitude": -8.861923,
+      "meios": {
+        "operacionais": 7,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828608",
+      "data": "28-12-2026",
+      "hora": "19:59",
+      "distrito": "Viseu",
+      "concelho": "Lamego",
+      "freguesia": "Lamego (Almacave E Sé)",
+      "localidade": "Lamego (Almacave E Sé) Electro Reparadora De Lamego, Rua Da Olaria 92",
+      "natureza": "Hotelaria e Restauração",
+      "estado": "Em Curso",
+      "estado_cor": "B81E1F",
+      "importante": false,
+      "latitude": 41.09769,
+      "longitude": -7.80857,
+      "meios": {
+        "operacionais": 20,
+        "terrestres": 6,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828581",
+      "data": "28-12-2026",
+      "hora": "19:53",
+      "distrito": "Castelo Branco",
+      "concelho": "Castelo Branco",
+      "freguesia": "Alcains",
+      "localidade": "Alcains Rua Mestre Pereira Monteiro 26",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 39.91875,
+      "longitude": -7.457808,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261828444",
+      "data": "28-12-2026",
+      "hora": "19:15",
+      "distrito": "Porto",
+      "concelho": "Marco De Canaveses",
+      "freguesia": "Alpendorada, Várzea E Torrão",
+      "localidade": "Alpendorada, Várzea E Torrão Rua De Manhão",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.075818,
+      "longitude": -8.265655,
+      "meios": {
+        "operacionais": 7,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    }
+  ],
+  "outras_relevantes": [
+    {
+      "id": "20261654773",
+      "data": "21-11-2026",
+      "hora": "10:24",
+      "distrito": "Santarém",
+      "concelho": "Vila Nova Da Barquinha",
+      "freguesia": "Praia Do Ribatejo",
+      "localidade": "Médio Tejo  ---",
+      "natureza": "Cheia",
+      "estado": "Vigilância",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 39.485638,
+      "longitude": -8.357309,
+      "meios": {
+        "operacionais": 0,
+        "terrestres": 0,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261639960",
+      "data": "18-11-2026",
+      "hora": "20:25",
+      "distrito": "Guarda",
+      "concelho": "Manteigas",
+      "freguesia": "Manteigas (São Pedro)",
+      "localidade": "Manteigas (São Pedro) Rua Sá Da Bandeira",
+      "natureza": "Movimento de massa",
+      "estado": "Vigilância",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 40.40163,
+      "longitude": -7.54014,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261595084",
+      "data": "09-11-2026",
+      "hora": "10:00",
+      "distrito": "Leiria",
+      "concelho": "Leiria",
+      "freguesia": "Leiria, Pousos, Barreira E Cortes",
+      "localidade": "Leiria Csrepc Região De Leiria",
+      "natureza": "Situação Crítica",
+      "estado": "Vigilância",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 39.749179,
+      "longitude": -8.802832,
+      "meios": {
+        "operacionais": 0,
+        "terrestres": 0,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20260190881",
+      "data": "05-02-2026",
+      "hora": "10:00",
+      "distrito": "Castelo Branco",
+      "concelho": "Sertã",
+      "freguesia": "Pedrógão Pequeno",
+      "localidade": "Pedrogão Pequeno En 2 - Pedrogão Pequeno",
+      "natureza": "Movimento de massa",
+      "estado": "Chegada ao TO",
+      "estado_cor": "B81E1F",
+      "importante": false,
+      "latitude": 39.913035,
+      "longitude": -8.132459,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    }
+  ]
+}
