@@ -1,33 +1,33 @@
 {
-  "ultima_atualizacao_utc": "2026-12-28T21:55:41Z",
+  "ultima_atualizacao_utc": "2026-12-28T22:46:26Z",
   "servicos": {
     "ipma_sismos": {
       "estado": "ONLINE",
-      "latencia_ms": 1675
+      "latencia_ms": 867
     },
     "ipma_avisos": {
       "estado": "ONLINE",
-      "latencia_ms": 718
+      "latencia_ms": 373
     },
     "fogos_pt": {
-      "estado": "ONLINE",
-      "latencia_ms": 1159
+      "estado": "OFFLINE",
+      "erro": "429 Client Error: Too Many Requests for url: https://api.fogos.pt/v2/incidents/active?all=1"
     },
     "ipma_mar": {
-      "estado": "OFFLINE",
-      "erro": "404 Client Error: Not Found for url: https://api.ipma.pt/open-data/forecast/oceanography/daily/0.json"
+      "estado": "ONLINE",
+      "latencia_ms": 366
     },
     "ipma_rcm": {
       "estado": "OFFLINE",
-      "erro": "404 Client Error: Not Found for url: https://api.ipma.pt/open-data/forecast/meteorology/rcm/0.json"
+      "erro": "404 Client Error: Not Found for url: https://api.ipma.pt/open-data/forecast/meteorology/rcm/rdm-d0.json"
     },
     "ipma_uv": {
       "estado": "ONLINE",
-      "latencia_ms": 600
+      "latencia_ms": 371
     },
     "ipma_estacoes": {
       "estado": "ONLINE",
-      "latencia_ms": 1223
+      "latencia_ms": 559
     }
   }
 }
