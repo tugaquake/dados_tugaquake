@@ -170,8 +170,8 @@ def main():
         status["servicos"]["fogos_pt"] = {"estado": "OFFLINE", "erro": str(e)}
 
     outros_servicos = {
-        "ipma_mar": "https://api.ipma.pt/open-data/forecast/oceanography/daily/0.json",
-        "ipma_rcm": "https://api.ipma.pt/open-data/forecast/meteorology/rcm/0.json",
+        "ipma_mar": "https://api.ipma.pt/open-data/forecast/oceanography/daily/hp-daily-sea-forecast-day0.json",
+        "ipma_rcm": "https://api.ipma.pt/open-data/forecast/meteorology/rcm/rdm-d0.json",
         "ipma_uv": "https://api.ipma.pt/open-data/forecast/meteorology/uv/uv.json",
         "ipma_estacoes": "https://api.ipma.pt/open-data/observation/meteorology/stations/observations.json"
     }
