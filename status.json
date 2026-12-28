@@ -1,13 +1,13 @@
 {
-  "ultima_atualizacao_utc": "2026-12-28T22:46:26Z",
+  "ultima_atualizacao_utc": "2026-12-28T22:51:18Z",
   "servicos": {
     "ipma_sismos": {
       "estado": "ONLINE",
-      "latencia_ms": 867
+      "latencia_ms": 1201
     },
     "ipma_avisos": {
       "estado": "ONLINE",
-      "latencia_ms": 373
+      "latencia_ms": 473
     },
     "fogos_pt": {
       "estado": "OFFLINE",
@@ -15,19 +15,19 @@
     },
     "ipma_mar": {
       "estado": "ONLINE",
-      "latencia_ms": 366
+      "latencia_ms": 464
     },
     "ipma_rcm": {
-      "estado": "OFFLINE",
-      "erro": "404 Client Error: Not Found for url: https://api.ipma.pt/open-data/forecast/meteorology/rcm/rdm-d0.json"
+      "estado": "ONLINE",
+      "latencia_ms": 568
     },
     "ipma_uv": {
       "estado": "ONLINE",
-      "latencia_ms": 371
+      "latencia_ms": 574
     },
     "ipma_estacoes": {
       "estado": "ONLINE",
-      "latencia_ms": 559
+      "latencia_ms": 665
     }
   }
 }
