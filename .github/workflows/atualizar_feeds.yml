@@ -32,4 +32,9 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "TugaQuake Bot"
           git add sismos.json avisos_meteo.json incendios.json status.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática de feeds" && git push)
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "Atualização automática de feeds"
+            git push
+          else
+            echo "Sem alterações novas para guardar."
+          fi
