@@ -39,3 +39,5 @@ jobs:
           else
             echo "Sem alterações novas para guardar."
           fi
+
+# atualizar_feeds.yml
