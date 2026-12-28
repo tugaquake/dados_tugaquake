@@ -34,6 +34,7 @@ jobs:
           git add sismos.json avisos_meteo.json incendios.json status.json
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "Atualização automática de feeds"
+            git pull --rebase -X theirs origin main
             git push
           else
             echo "Sem alterações novas para guardar."
