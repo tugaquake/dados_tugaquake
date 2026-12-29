@@ -1,25 +1,130 @@
 {
-  "atualizado_em": "2026-12-29T04:02:47Z",
-  "total_incendios": 2,
+  "atualizado_em": "2026-12-29T12:23:04Z",
+  "total_incendios": 7,
   "total_outras_relevantes": 4,
   "incendios": [
     {
-      "id": "20261829529",
+      "id": "20261831151",
       "data": "29-12-2026",
-      "hora": "02:20",
-      "distrito": "Beja",
-      "concelho": "Odemira",
-      "freguesia": "São Teotónio",
-      "localidade": "São Teotónio Rua De Odeceixe Nº43",
-      "natureza": "Habitacional",
-      "estado": "Em Curso",
-      "estado_cor": "B81E1F",
+      "hora": "11:50",
+      "distrito": "Aveiro",
+      "concelho": "Sever Do Vouga",
+      "freguesia": "Silva Escura",
+      "localidade": "Silva Escura  ---",
+      "natureza": "Queima",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
       "importante": false,
-      "latitude": 37.507282,
-      "longitude": -8.706967,
+      "latitude": 40.756744,
+      "longitude": -8.400757,
       "meios": {
-        "operacionais": 7,
-        "terrestres": 2,
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261831061",
+      "data": "29-12-2026",
+      "hora": "11:40",
+      "distrito": "Vila Real",
+      "concelho": "Chaves",
+      "freguesia": "Vila Verde Da Raia",
+      "localidade": "Vila Verde Da Raia Latlong(41.80415430,-7.42733110) - Estrada Acude 25, 9545-301 Chaves, Portugal",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.804218,
+      "longitude": -7.427288,
+      "meios": {
+        "operacionais": 11,
+        "terrestres": 4,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261831055",
+      "data": "29-12-2026",
+      "hora": "11:35",
+      "distrito": "Bragança",
+      "concelho": "Miranda Do Douro",
+      "freguesia": "Sendim E Atenor",
+      "localidade": "Sendim  ---",
+      "natureza": "Habitacional",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.389108,
+      "longitude": -6.424666,
+      "meios": {
+        "operacionais": 3,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261830902",
+      "data": "29-12-2026",
+      "hora": "11:13",
+      "distrito": "Viseu",
+      "concelho": "Mangualde",
+      "freguesia": "Cunha Baixa",
+      "localidade": "Cunha Baixa Cunha Baixa",
+      "natureza": "Mato",
+      "estado": "Em Resolução",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 40.558865,
+      "longitude": -7.759333,
+      "meios": {
+        "operacionais": 6,
+        "terrestres": 3,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261830379",
+      "data": "29-12-2026",
+      "hora": "09:30",
+      "distrito": "Porto",
+      "concelho": "Amarante",
+      "freguesia": "Aboadela, Sanche E Várzea",
+      "localidade": "Covelo Do Monte  ---",
+      "natureza": "Gestão de Combustível",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.299886,
+      "longitude": -7.950457,
+      "meios": {
+        "operacionais": 17,
+        "terrestres": 7,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261830312",
+      "data": "29-12-2026",
+      "hora": "09:14",
+      "distrito": "Leiria",
+      "concelho": "Porto De Mós",
+      "freguesia": "Alqueidão Da Serra",
+      "localidade": "Alqueidão Da Serra Covas Altas",
+      "natureza": "Prevenção a Queimadas",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 39.599508,
+      "longitude": -8.760331,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 1,
         "aereos": 0,
         "aquaticos": 0
       }
@@ -39,8 +144,8 @@
       "latitude": 41.097563,
       "longitude": -7.808317,
       "meios": {
-        "operacionais": 9,
-        "terrestres": 3,
+        "operacionais": 0,
+        "terrestres": 0,
         "aereos": 0,
         "aquaticos": 0
       }
