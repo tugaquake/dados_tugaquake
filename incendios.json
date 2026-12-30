@@ -1,8 +1,303 @@
 {
-  "atualizado_em": "2026-12-30T08:16:52Z",
-  "total_incendios": 0,
+  "atualizado_em": "2026-12-30T16:17:48Z",
+  "total_incendios": 14,
   "total_outras_relevantes": 4,
-  "incendios": [],
+  "incendios": [
+    {
+      "id": "20261837116",
+      "data": "30-12-2026",
+      "hora": "15:58",
+      "distrito": "Aveiro",
+      "concelho": "Oliveira De Azeméis",
+      "freguesia": "Vila De Cucujães",
+      "localidade": "Vila De Cucujães Rua De Conde Faria 96A, 3720-376 Oliveira De Azeméis, Portugal",
+      "natureza": "Habitacional",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 40.8792,
+      "longitude": -8.49314,
+      "meios": {
+        "operacionais": 3,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261837157",
+      "data": "30-12-2026",
+      "hora": "16:01",
+      "distrito": "Setúbal",
+      "concelho": "Seixal",
+      "freguesia": "Amora",
+      "localidade": "Amora Rua Dos Operários",
+      "natureza": "Detritos confinados",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 38.624582,
+      "longitude": -9.125227,
+      "meios": {
+        "operacionais": 4,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261837097",
+      "data": "30-12-2026",
+      "hora": "15:55",
+      "distrito": "Porto",
+      "concelho": "Paredes",
+      "freguesia": "Cristelo",
+      "localidade": "Cristelo Rua Dr. Bernardo Pacheco Perreira Leite 215, 4580-352 Paredes, Portugal",
+      "natureza": "Equipamentos",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.2252,
+      "longitude": -8.36175,
+      "meios": {
+        "operacionais": 4,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261837062",
+      "data": "30-12-2026",
+      "hora": "15:45",
+      "distrito": "Beja",
+      "concelho": "Barrancos",
+      "freguesia": "Barrancos",
+      "localidade": "Barrancos Rua Do Pinhão",
+      "natureza": "Detritos confinados",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 38.126719,
+      "longitude": -6.974376,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836999",
+      "data": "30-12-2026",
+      "hora": "15:38",
+      "distrito": "Porto",
+      "concelho": "Porto",
+      "freguesia": "Campanhã",
+      "localidade": "Campanhã Rua De Santa Marta De Penaguião, Porto, Portugal",
+      "natureza": "Detritos confinados",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.15955,
+      "longitude": -8.56996,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836970",
+      "data": "30-12-2026",
+      "hora": "15:29",
+      "distrito": "Viana Do Castelo",
+      "concelho": "Ponte De Lima",
+      "freguesia": "Bertiandos",
+      "localidade": "Avenida Da Igreja 123c Avenida Da Igreja 123c",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.764777,
+      "longitude": -8.625082,
+      "meios": {
+        "operacionais": 5,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836971",
+      "data": "30-12-2026",
+      "hora": "15:23",
+      "distrito": "Viseu",
+      "concelho": "Armamar",
+      "freguesia": "Cimbres",
+      "localidade": "Cimbres Rua Da Carranca",
+      "natureza": "Habitacional",
+      "estado": "Em Resolução",
+      "estado_cor": "6ABF59",
+      "importante": false,
+      "latitude": 41.049885,
+      "longitude": -7.701895,
+      "meios": {
+        "operacionais": 6,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836938",
+      "data": "30-12-2026",
+      "hora": "15:18",
+      "distrito": "Aveiro",
+      "concelho": "Castelo De Paiva",
+      "freguesia": "Real",
+      "localidade": "Real Rua Do Eiró,",
+      "natureza": "Equipamentos",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.03169,
+      "longitude": -8.288355,
+      "meios": {
+        "operacionais": 4,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836816",
+      "data": "30-12-2026",
+      "hora": "15:00",
+      "distrito": "Setúbal",
+      "concelho": "Setúbal",
+      "freguesia": "Setúbal (São Sebastião)",
+      "localidade": "Setúbal (São Sebastião) Avenida Belo Horizonte",
+      "natureza": "Produtos",
+      "estado": "Chegada ao TO",
+      "estado_cor": "B81E1F",
+      "importante": false,
+      "latitude": 38.51583,
+      "longitude": -8.864155,
+      "meios": {
+        "operacionais": 0,
+        "terrestres": 0,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836722",
+      "data": "30-12-2026",
+      "hora": "14:42",
+      "distrito": "Bragança",
+      "concelho": "Macedo De Cavaleiros",
+      "freguesia": "Vale De Prados",
+      "localidade": "Arrifana Arrifana",
+      "natureza": "Prevenção a Queimadas",
+      "estado": "Despacho de 1º Alerta",
+      "estado_cor": "FF6E02",
+      "importante": false,
+      "latitude": 41.557401,
+      "longitude": -6.935496,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836555",
+      "data": "30-12-2026",
+      "hora": "14:09",
+      "distrito": "Porto",
+      "concelho": "Lousada",
+      "freguesia": "Meinedo",
+      "localidade": "---  Rua De Sub Ribas",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.253372,
+      "longitude": -8.23907,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836348",
+      "data": "30-12-2026",
+      "hora": "13:35",
+      "distrito": "Coimbra",
+      "concelho": "Penela",
+      "freguesia": "São Miguel, Santa Eufémia E Rabaçal",
+      "localidade": "Penela Vale Do Infesto",
+      "natureza": "Queima",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 40.01406,
+      "longitude": -8.388391,
+      "meios": {
+        "operacionais": 7,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261836298",
+      "data": "30-12-2026",
+      "hora": "13:26",
+      "distrito": "Beja",
+      "concelho": "Beja",
+      "freguesia": "Baleizão",
+      "localidade": "Baleizão Rua Nova Do Paço Nº71",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 38.025973,
+      "longitude": -7.713452,
+      "meios": {
+        "operacionais": 2,
+        "terrestres": 1,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    },
+    {
+      "id": "20261835965",
+      "data": "30-12-2026",
+      "hora": "12:10",
+      "distrito": "Porto",
+      "concelho": "Paços De Ferreira",
+      "freguesia": "Paços De Ferreira",
+      "localidade": "Paços De Ferreira R Luis De Camões 109, Paços De Ferreira, Po, Portugal",
+      "natureza": "Habitacional",
+      "estado": "Conclusão",
+      "estado_cor": "BDBDBD",
+      "importante": false,
+      "latitude": 41.27904,
+      "longitude": -8.380573,
+      "meios": {
+        "operacionais": 7,
+        "terrestres": 2,
+        "aereos": 0,
+        "aquaticos": 0
+      }
+    }
+  ],
   "outras_relevantes": [
     {
       "id": "20261654773",

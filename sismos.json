@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T08:16:52Z",
+  "atualizado_em": "2026-12-30T16:17:48Z",
   "total": 60,
   "dados": [
+    {
+      "id": "2026-12-30T11:43:31_36.5950_-11.9940",
+      "regiao_ipma": "Continente/Madeira",
+      "hora_utc": "2026-12-30T11:43:31",
+      "magnitude": 2.2,
+      "tipo_mag": "L",
+      "profundidade_km": 41,
+      "latitude": 36.595,
+      "longitude": -11.994,
+      "local": "Gorringe",
+      "regiao_obs": "Gorringe",
+      "sentido": false,
+      "grau_intensidade": null,
+      "shakemap_url": null,
+      "fonte": "IPMA"
+    },
     {
       "id": "2026-12-30T05:31:42_41.0330_-7.8540",
       "regiao_ipma": "Continente/Madeira",
@@ -29,22 +45,6 @@
       "longitude": -9.071,
       "local": "Costa da Galiza (ESP)",
       "regiao_obs": "Costa da Galiza (ESP)",
-      "sentido": false,
-      "grau_intensidade": null,
-      "shakemap_url": null,
-      "fonte": "IPMA"
-    },
-    {
-      "id": "2026-12-30T03:36:33_37.8800_-26.2210",
-      "regiao_ipma": "Açores",
-      "hora_utc": "2026-12-30T03:36:33",
-      "magnitude": 2.0,
-      "tipo_mag": "L",
-      "profundidade_km": 2,
-      "latitude": 37.88,
-      "longitude": -26.221,
-      "local": "Fossa de Hirondelle",
-      "regiao_obs": "Fossa de Hirondelle",
       "sentido": false,
       "grau_intensidade": null,
       "shakemap_url": null,
