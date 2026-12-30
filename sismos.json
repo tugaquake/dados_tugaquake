@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T20:17:41Z",
+  "atualizado_em": "2026-12-30T01:23:38Z",
   "total": 60,
   "dados": [
     {
@@ -35,14 +35,14 @@
       "fonte": "IPMA"
     },
     {
-      "id": "2026-12-29T09:13:25_38.4260_-27.0240",
+      "id": "2026-12-29T09:13:24_38.4230_-27.0210",
       "regiao_ipma": "Açores",
-      "hora_utc": "2026-12-29T09:13:25",
+      "hora_utc": "2026-12-29T09:13:24",
       "magnitude": 2.0,
       "tipo_mag": "L",
       "profundidade_km": 3,
-      "latitude": 38.426,
-      "longitude": -27.024,
+      "latitude": 38.423,
+      "longitude": -27.021,
       "local": "SE Terceira (Castromar)",
       "regiao_obs": "SE Terceira (Castromar)",
       "sentido": false,
@@ -499,14 +499,14 @@
       "fonte": "IPMA"
     },
     {
-      "id": "2026-12-28T00:04:52_38.4270_-27.0210",
+      "id": "2026-12-28T00:04:53_38.4270_-27.0300",
       "regiao_ipma": "Açores",
-      "hora_utc": "2026-12-28T00:04:52",
+      "hora_utc": "2026-12-28T00:04:53",
       "magnitude": 2.4,
       "tipo_mag": "L",
       "profundidade_km": 6,
       "latitude": 38.427,
-      "longitude": -27.021,
+      "longitude": -27.03,
       "local": "SE Terceira (Castromar)",
       "regiao_obs": "SE Terceira (Castromar)",
       "sentido": false,
