@@ -1,33 +1,33 @@
 {
-  "ultima_atualizacao_utc": "2026-12-31T02:49:26Z",
+  "ultima_atualizacao_utc": "2026-12-31T09:55:10Z",
   "servicos": {
     "ipma_sismos": {
       "estado": "ONLINE",
-      "latencia_ms": 1630
+      "latencia_ms": 1377
     },
     "ipma_avisos": {
       "estado": "ONLINE",
-      "latencia_ms": 703
+      "latencia_ms": 696
     },
     "fogos_pt": {
-      "estado": "OFFLINE",
-      "erro": "429 Client Error: Too Many Requests for url: https://api.fogos.pt/v2/incidents/active?all=1"
+      "estado": "ONLINE",
+      "latencia_ms": 1274
     },
     "ipma_mar": {
       "estado": "ONLINE",
-      "latencia_ms": 670
+      "latencia_ms": 686
     },
     "ipma_rcm": {
       "estado": "ONLINE",
-      "latencia_ms": 531
+      "latencia_ms": 683
     },
     "ipma_uv": {
       "estado": "ONLINE",
-      "latencia_ms": 811
+      "latencia_ms": 685
     },
     "ipma_estacoes": {
       "estado": "ONLINE",
-      "latencia_ms": 1246
+      "latencia_ms": 1014
     }
   }
 }
