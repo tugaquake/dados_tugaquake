@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T22:14:14Z",
+  "atualizado_em": "2026-12-31T02:49:26Z",
   "total": 60,
   "dados": [
+    {
+      "id": "2026-12-31T00:49:19_38.4330_-27.0210",
+      "regiao_ipma": "Açores",
+      "hora_utc": "2026-12-31T00:49:19",
+      "magnitude": 2.3,
+      "tipo_mag": "L",
+      "profundidade_km": 6,
+      "latitude": 38.433,
+      "longitude": -27.021,
+      "local": "SE Terceira (Castromar)",
+      "regiao_obs": "SE Terceira (Castromar)",
+      "sentido": false,
+      "grau_intensidade": null,
+      "shakemap_url": null,
+      "fonte": "IPMA"
+    },
     {
       "id": "2026-12-30T12:52:28_37.3270_-8.6270",
       "regiao_ipma": "Continente/Madeira",
@@ -941,22 +957,6 @@
       "longitude": -3.732,
       "local": "NE Al Hoceima (MARR)",
       "regiao_obs": "NE Al Hoceima (MARR)",
-      "sentido": false,
-      "grau_intensidade": null,
-      "shakemap_url": null,
-      "fonte": "IPMA"
-    },
-    {
-      "id": "2026-12-26T06:35:07_36.9420_-13.5480",
-      "regiao_ipma": "Continente/Madeira",
-      "hora_utc": "2026-12-26T06:35:07",
-      "magnitude": 1.9,
-      "tipo_mag": "L",
-      "profundidade_km": 10,
-      "latitude": 36.942,
-      "longitude": -13.548,
-      "local": "Josephine",
-      "regiao_obs": "Josephine",
       "sentido": false,
       "grau_intensidade": null,
       "shakemap_url": null,
