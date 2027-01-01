@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2027-01-01T03:31:11Z",
+  "atualizado_em": "2027-01-01T11:48:09Z",
   "total": 60,
   "dados": [
+    {
+      "id": "20270101044209C",
+      "regiao_ipma": "Continente/Madeira",
+      "hora_utc": "2027-01-01T04:42:10",
+      "magnitude": 2.2,
+      "tipo_mag": "L",
+      "profundidade_km": 19,
+      "latitude": 39.021,
+      "longitude": -9.253,
+      "local": "SE Torres Vedras",
+      "regiao_obs": "SE Torres Vedras",
+      "sentido": false,
+      "grau_intensidade": null,
+      "shakemap_url": null,
+      "fonte": "IPMA"
+    },
     {
       "id": "2026-12-31T08:50:33_36.9140_-10.3750",
       "regiao_ipma": "Continente/Madeira",
@@ -941,22 +957,6 @@
       "longitude": -6.065,
       "local": "Costa de Marrocos",
       "regiao_obs": "Costa de Marrocos",
-      "sentido": false,
-      "grau_intensidade": null,
-      "shakemap_url": null,
-      "fonte": "IPMA"
-    },
-    {
-      "id": "2026-12-27T06:28:01_36.3090_-10.6100",
-      "regiao_ipma": "Continente/Madeira",
-      "hora_utc": "2026-12-27T06:28:01",
-      "magnitude": 3.8,
-      "tipo_mag": "L",
-      "profundidade_km": 31,
-      "latitude": 36.309,
-      "longitude": -10.61,
-      "local": "Gorringe",
-      "regiao_obs": "Gorringe",
       "sentido": false,
       "grau_intensidade": null,
       "shakemap_url": null,

@@ -1,33 +1,33 @@
 {
-  "ultima_atualizacao_utc": "2027-01-01T03:31:11Z",
+  "ultima_atualizacao_utc": "2027-01-01T11:48:09Z",
   "servicos": {
     "ipma_sismos": {
       "estado": "ONLINE",
-      "latencia_ms": 1736
+      "latencia_ms": 1532
     },
     "ipma_avisos": {
       "estado": "ONLINE",
-      "latencia_ms": 640
+      "latencia_ms": 675
     },
     "fogos_pt": {
       "estado": "ONLINE",
-      "latencia_ms": 1225
+      "latencia_ms": 1547
     },
     "ipma_mar": {
       "estado": "ONLINE",
-      "latencia_ms": 733
+      "latencia_ms": 671
     },
     "ipma_rcm": {
       "estado": "ONLINE",
-      "latencia_ms": 627
+      "latencia_ms": 673
     },
     "ipma_uv": {
       "estado": "ONLINE",
-      "latencia_ms": 463
+      "latencia_ms": 840
     },
     "ipma_estacoes": {
       "estado": "ONLINE",
-      "latencia_ms": 1112
+      "latencia_ms": 1137
     }
   }
 }
