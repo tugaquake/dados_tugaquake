@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2027-01-02T00:39:14Z",
+  "atualizado_em": "2027-01-02T07:09:54Z",
   "total": 10,
   "dados": [
     {
       "area": "PTO",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -22,7 +22,7 @@
       "area": "VCT",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -38,7 +38,7 @@
       "area": "LSB",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -46,7 +46,7 @@
       "area": "LRA",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -54,7 +54,7 @@
       "area": "AVR",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -62,7 +62,7 @@
       "area": "CBR",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
@@ -70,7 +70,7 @@
       "area": "BRG",
       "tipo": "Agitação Marítima",
       "nivel": "yellow",
-      "inicio": "2027-01-01T16:41:00",
+      "inicio": "2027-01-02T00:41:00",
       "fim": "2027-01-02T18:00:00",
       "texto": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
     },
